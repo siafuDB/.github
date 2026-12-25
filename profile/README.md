@@ -15,6 +15,10 @@ We separate memory, adaptive signal transfer, and graph replication so that each
 | [Documentation](https://github.com/siafuDB/docs)                    | Shared documentation and architecture guidance. The versioned NTL specification remains canonical in [its repository](https://github.com/siafuDB/ntl/tree/main/docs/spec). |
 | [Kuzu reference](https://github.com/siafuDB/siafudb-kuzu)           | Reference-only capability comparison for the Rust engine; not a runtime dependency.                                                                                        |
 
+## Distributed participation
+
+Honeycomb is the research direction for voluntary participation in a distributed network. Personal memory remains under its owner’s control on the device; participating systems can relay and exchange permitted data without making the cloud the sole owner of memory. This is a target architecture, not a claim of production readiness.
+
 ## Research and evidence
 
 The [Bundu Living Laboratory](https://lab.bundu.org) publishes reproducible experiments, including negative and inconclusive findings. [BL-010](https://github.com/bundu-labs/living-lab/issues/40) tracks an experimental integration of the graph engine, Cell, OpenNTL, GSP and [Mzizi](https://github.com/mzizi-dev/mzizi), the agent-oriented language lowering to Rust. Local proof results are not a claim of production readiness or cloud/device-wide convergence.
