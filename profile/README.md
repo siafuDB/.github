@@ -6,14 +6,14 @@ We separate memory, adaptive signal transfer, and graph replication so that each
 
 ## Project repositories
 
-| Repository | Responsibility |
-| --- | --- |
-| [SiafuDB](https://github.com/siafuDB/siafudb) | Native Rust graph engine and persistent memory, with browser and native targets. |
-| [OpenNTL / Neural Transfer Layer](https://github.com/siafuDB/ntl) | Independent Rust signal transport, signed signals, adaptive routing, and pluggable node storage. |
-| [Graph Sync Protocol (GSP)](https://github.com/siafuDB/siafudb-gsp) | Independent graph replication protocol, convergence rules, wire format and relay. |
-| [Cell](https://github.com/siafuDB/cell) | Experimental sealed, verifiable data and entity-associated memory model. |
-| [Documentation](https://github.com/siafuDB/docs) | Shared documentation and architecture guidance. The versioned NTL specification remains canonical in [its repository](https://github.com/siafuDB/ntl/tree/main/docs/spec). |
-| [Kuzu reference](https://github.com/siafuDB/siafudb-kuzu) | Reference-only capability comparison for the Rust engine; not a runtime dependency. |
+| Repository                                                          | Responsibility                                                                                                                                                             |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [SiafuDB](https://github.com/siafuDB/siafudb)                       | Native Rust graph engine and persistent memory, with browser and native targets.                                                                                           |
+| [OpenNTL / Neural Transfer Layer](https://github.com/siafuDB/ntl)   | Independent Rust signal transport, signed signals, adaptive routing, and pluggable node storage.                                                                           |
+| [Graph Sync Protocol (GSP)](https://github.com/siafuDB/siafudb-gsp) | Independent graph replication protocol, convergence rules, wire format and relay.                                                                                          |
+| [Cell](https://github.com/siafuDB/cell)                             | Experimental sealed, verifiable data and entity-associated memory model.                                                                                                   |
+| [Documentation](https://github.com/siafuDB/docs)                    | Shared documentation and architecture guidance. The versioned NTL specification remains canonical in [its repository](https://github.com/siafuDB/ntl/tree/main/docs/spec). |
+| [Kuzu reference](https://github.com/siafuDB/siafudb-kuzu)           | Reference-only capability comparison for the Rust engine; not a runtime dependency.                                                                                        |
 
 ## Research and evidence
 
