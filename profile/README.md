@@ -2,7 +2,7 @@
 
 A Bundu Foundation project researching distributed, brain-inspired computing for devices, edge systems, and the cloud.
 
-We separate memory, adaptive signal transfer, and graph replication so that each can evolve and be tested independently. The aim is a coherent system with verifiable memory and portable, resilient replicas, beyond Web3. The architecture draws inspiration from neural networks without claiming to reproduce a biological brain.
+We separate memory, adaptive signal transfer, and graph replication so that each can evolve and be tested independently. The aim is a coherent system with verifiable memory and portable, resilient replicas, where your data stays yours. The architecture draws inspiration from neural networks without claiming to reproduce a biological brain.
 
 ## Project repositories
 
